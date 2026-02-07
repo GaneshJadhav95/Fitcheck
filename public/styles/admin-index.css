@@ -1,0 +1,35 @@
+body {
+	background:#f4f6f9;
+	font-family: 'Segoe UI', sans-serif;
+}
+
+.sidebar {
+	width: 240px;
+	min-height: 100vh;
+	background: #212529;
+}
+
+.sidebar h4 {
+	border-bottom: 1px solid #333;
+}
+
+.sidebar a {
+	color: #ddd;
+	padding: 12px 20px;
+	display: block;
+	text-decoration: none;
+}
+
+.sidebar a:hover {
+	background: #343a40;
+	color: #fff;
+}
+
+.card {
+	border-radius: 15px;
+}
+
+.stat-icon {
+	font-size: 32px;
+	opacity: 0.3;
+}
